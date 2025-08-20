@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Montserrat", sans-serif;
+  box-sizing: border-box;
+}
+body {
+  background-color: #f0f0f0;
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  margin: 44px 0 84px 76px;
+}
+
+.link-header {
+  font-weight: 600;
+  line-height: 29px;
+  color: #989d9c;
+  font-size: 24px;
+  cursor: pointer;
+  margin-right: 23px;
+}
+
+.button-header {
+  border-radius: 20.5px;
+  background: #665ae1;
+  color: white;
+  width: 130px;
+  height: 41px;
+  border: none;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 29px;
+  cursor: pointer;
+}
+.logo-image {
+  width: 568px;
+  height: 500px;
+  margin-left: 125px;
+  display: inline-block;
+}
+
+section {
+  display: inline-block;
+  margin-left: 86px;
+}
+
+h1 {
+  color: #515151;
+  font-size: 100px;
+  font-weight: 900;
+  line-height: 122px;
+}
+
+h2 {
+  color: #515151;
+  font-size: 56px;
+  font-weight: 500;
+  line-height: 71px;
+  width: 515px;
+}
+
+p {
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 29px;
+  color: #848484;
+  width: 515px;
+  margin: 32px 0 65px 0;
+}
+
+.button-main {
+  background-color: #adff00;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 28px;
+  width: 239px;
+  height: 64px;
+  border: none;
+  cursor: pointer;
+  line-height: 34px;
+  filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
+}
+
+@media screen and (max-width: 800px) {
+  header {
+    display: none;
+  }
+
+  main {
+    flex-direction: column; /* Empilha os elementos verticalmente */
+    text-align: center;
+    margin: 0;
+  }
+
+  .logo-image {
+    width: 94%; /* Ocupe a maior parte da tela */
+    height: auto;
+    margin: 149px 12px 24px 12px;
+  }
+
+  section {
+    width: 90%; /* Ajuste a largura da seção */
+    margin: 0;
+  }
+
+  h1,
+  h2 {
+    width: 100%; /* Garanta que ocupem toda a largura */
+  }
+
+  h1 {
+    font-size: 55px;
+    width: 263px;
+    height: 40px;
+    line-height: 29px;
+    margin: auto;
+  }
+
+  h2 {
+    font-size: 30px;
+    line-height: normal;
+  }
+
+  /* Remova o display: none do 'p' se quiser que ele apareça */
+  p {
+    display: none;
+  }
+
+  .button-main {
+    margin-top: 17px;
+  }
+}
